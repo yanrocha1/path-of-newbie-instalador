@@ -1,7 +1,39 @@
 # Path of Newbie
 
-Versão de teste, para Windows.
+**Português** · [English](#english)
 
-A primeira versão chega em 25/12. O link para baixar vai aparecer aqui.
+Um app grátis para PC com Windows. Ele conhece a sua build de Path of Exile 2: mostra o próximo ponto da árvore e, quando você copia um item no jogo, diz se vale usar e quanto pedem por parecidos.
 
-This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
+# [⬇️ Baixar para Windows](https://github.com/yanrocha1/path-of-newbie-instalador/releases/latest/download/PathOfNewbie-Setup.exe)
+
+Uns 210 MB, sem conta. É uma versão de teste: vai ter erro.
+
+1. **Baixe no PC.** Se o navegador segurar o arquivo, abra a lista de downloads e escolha **Manter** (no Chrome, **Baixar mesmo assim**).
+2. **Abra o arquivo.** Se surgir uma tela azul, aperte **Mais informações** e **Executar assim mesmo**. O aviso aparece porque o app é novo e ainda não tem assinatura paga.
+3. **Siga as perguntas da primeira tela.** O app abre sozinho no fim.
+
+Baixe só por esta página. Se o aviso falar em vírus, não abra o arquivo e avise quem te passou o app.
+
+**Sobre o valor dos itens:** o app busca sozinho no site oficial de trocas, e as regras do jogo não permitem busca automática. Não achamos ban confirmado por isso, mas o risco existe. Para desligar: **Ajustes → Geral → Buscar o valor no site de trocas**.
+
+**O uso é por sua conta e risco.** Projeto de fãs, sem ligação com a Grinding Gear Games.
+
+---
+
+## English
+
+A free app for Windows PCs. It knows your Path of Exile 2 build: it shows your next passive point and, when you copy an item in the game, tells you if it is worth using and what people ask for similar ones.
+
+# [⬇️ Download for Windows](https://github.com/yanrocha1/path-of-newbie-instalador/releases/latest/download/PathOfNewbie-Setup.exe)
+
+About 210 MB, no account needed. This is a test version: expect bugs.
+
+1. **Download it on your PC.** If the browser holds the file, open the downloads list and choose **Keep** (in Chrome, **Download anyway**).
+2. **Open the file.** If a blue screen shows up, press **More info**, then **Run anyway**. You see it because the app is new and has no paid signature yet.
+3. **Answer the questions on the first screen.** The app opens by itself at the end.
+
+Download it only from this page. If the warning mentions a virus, do not open the file and tell whoever sent you the app.
+
+**About item values:** the app searches the official trade site by itself, and the game's rules do not allow automated searches. We found no confirmed ban for this, but the risk is real. To turn it off: **Settings → General → Look up the value on the trade site**.
+
+**Use it at your own risk.** This is a fan project. This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
