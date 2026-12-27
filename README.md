@@ -16,6 +16,8 @@ Baixe só por esta página. Se o aviso falar em vírus, não abra o arquivo e av
 
 **Sobre o valor dos itens:** o app busca sozinho no site oficial de trocas, e as regras do jogo não permitem busca automática. Não achamos ban confirmado por isso, mas o risco existe. Para desligar: **Ajustes → Geral → Buscar o valor no site de trocas**.
 
+**Código aberto:** o código está em [yanrocha1/path-of-newbie](https://github.com/yanrocha1/path-of-newbie), com licença MIT.
+
 **O uso é por sua conta e risco.** Projeto de fãs, sem ligação com a Grinding Gear Games.
 
 ---
@@ -35,5 +37,7 @@ About 210 MB, no account needed. This is a test version: expect bugs.
 Download it only from this page. If the warning mentions a virus, do not open the file and tell whoever sent you the app.
 
 **About item values:** the app searches the official trade site by itself, and the game's rules do not allow automated searches. We found no confirmed ban for this, but the risk is real. To turn it off: **Settings → General → Look up the value on the trade site**.
+
+**Open source:** the code lives at [yanrocha1/path-of-newbie](https://github.com/yanrocha1/path-of-newbie), under the MIT license.
 
 **Use it at your own risk.** This is a fan project. This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
