@@ -2,11 +2,13 @@
 
 **Português** · [English](#english)
 
-Um app grátis para PC com Windows. Ele conhece a sua build de Path of Exile 2: mostra o próximo ponto da árvore e, quando você copia um item no jogo, diz se vale usar e quanto pedem por parecidos.
+Um app grátis para PC com Windows. Ele conhece a sua build de Path of Exile 2: mostra o próximo ponto da árvore e, quando você copia um item no jogo, diz se vale usar e quanto pedem por parecidos. Funciona sem IA; quem quiser, conversa com um bot.
+
+![A aba Jogando: o próximo ponto da árvore e as peças de um personagem inventado](https://raw.githubusercontent.com/yanrocha1/path-of-newbie/main/docs/path-of-newbie/visual/readme/playing.webp)
 
 # [⬇️ Baixar para Windows](https://github.com/yanrocha1/path-of-newbie-instalador/releases/latest/download/PathOfNewbie-Setup.exe)
 
-Uns 210 MB, sem conta. É uma versão de teste: vai ter erro.
+Uns 230 MB, sem conta. É uma versão de teste: vai ter erro.
 
 1. **Baixe no PC.** Se o navegador segurar o arquivo, abra a lista de downloads e escolha **Manter** (no Chrome, **Baixar mesmo assim**).
 2. **Abra o arquivo.** Se surgir uma tela azul, aperte **Mais informações** e **Executar assim mesmo**. O aviso aparece porque o app é novo e ainda não tem assinatura paga.
@@ -24,11 +26,13 @@ Baixe só por esta página. Se o aviso falar em vírus, não abra o arquivo e av
 
 ## English
 
-A free app for Windows PCs. It knows your Path of Exile 2 build: it shows your next passive point and, when you copy an item in the game, tells you if it is worth using and what people ask for similar ones.
+A free app for Windows PCs. It knows your Path of Exile 2 build: it shows your next passive point and, when you copy an item in the game, tells you if it is worth using and what people ask for similar ones. It works without AI; if you want, talk to a bot.
+
+![The Playing tab: the next passive point and the gear of a made-up character](https://raw.githubusercontent.com/yanrocha1/path-of-newbie/main/docs/path-of-newbie/visual/readme/playing.webp)
 
 # [⬇️ Download for Windows](https://github.com/yanrocha1/path-of-newbie-instalador/releases/latest/download/PathOfNewbie-Setup.exe)
 
-About 210 MB, no account needed. This is a test version: expect bugs.
+About 230 MB, no account needed. This is a test version: expect bugs.
 
 1. **Download it on your PC.** If the browser holds the file, open the downloads list and choose **Keep** (in Chrome, **Download anyway**).
 2. **Open the file.** If a blue screen shows up, press **More info**, then **Run anyway**. You see it because the app is new and has no paid signature yet.
