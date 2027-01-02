@@ -2,7 +2,7 @@
 
 **Português** · [English](#english)
 
-Um app grátis para PC com Windows. Ele conhece a sua build de Path of Exile 2: mostra o próximo ponto da árvore e, quando você copia um item no jogo, diz se vale usar e quanto pedem por parecidos. Funciona sem IA; quem quiser, conversa com um bot.
+Um app grátis para PC com Windows. Ele conhece a sua build de Path of Exile 2: mostra o próximo ponto da árvore e, quando você copia um item no jogo, diz se vale usar e quanto pedem por parecidos. Funciona sem IA; quem quiser, conversa com um assistente de IA.
 
 ![A aba Jogando: o próximo ponto da árvore e as peças de um personagem inventado](https://raw.githubusercontent.com/yanrocha1/path-of-newbie/main/docs/path-of-newbie/visual/readme/playing.webp)
 
@@ -16,7 +16,7 @@ Uns 230 MB, sem conta. É uma versão de teste: vai ter erro.
 
 Baixe só por esta página. Se o aviso falar em vírus, não abra o arquivo e avise quem te passou o app.
 
-**Sobre o valor dos itens:** o app busca sozinho no site oficial de trocas, e as regras do jogo não permitem busca automática. Não achamos ban confirmado por isso, mas o risco existe. Para desligar: **Ajustes → Geral → Buscar o valor no site de trocas**.
+**Sobre o preço dos itens:** o app busca sozinho no site oficial de trocas, e as regras do jogo não permitem busca automática. Não achamos ban confirmado por isso, mas o risco existe. Para desligar: **Ajustes → Geral → Preço automático ao copiar**.
 
 **Código aberto:** o código está em [yanrocha1/path-of-newbie](https://github.com/yanrocha1/path-of-newbie), com licença MIT.
 
@@ -26,7 +26,7 @@ Baixe só por esta página. Se o aviso falar em vírus, não abra o arquivo e av
 
 ## English
 
-A free app for Windows PCs. It knows your Path of Exile 2 build: it shows your next passive point and, when you copy an item in the game, tells you if it is worth using and what people ask for similar ones. It works without AI; if you want, talk to a bot.
+A free app for Windows PCs. It knows your Path of Exile 2 build: it shows your next passive point and, when you copy an item in the game, tells you if it is worth using and what people ask for similar ones. It works without AI; if you want, talk to an AI assistant.
 
 ![The Playing tab: the next passive point and the gear of a made-up character](https://raw.githubusercontent.com/yanrocha1/path-of-newbie/main/docs/path-of-newbie/visual/readme/playing.webp)
 
@@ -40,7 +40,7 @@ About 230 MB, no account needed. This is a test version: expect bugs.
 
 Download it only from this page. If the warning mentions a virus, do not open the file and tell whoever sent you the app.
 
-**About item values:** the app searches the official trade site by itself, and the game's rules do not allow automated searches. We found no confirmed ban for this, but the risk is real. To turn it off: **Settings → General → Look up the value on the trade site**.
+**About item prices:** the app searches the official trade site by itself, and the game's rules do not allow automated searches. We found no confirmed ban for this, but the risk is real. To turn it off: **Settings → General → Automatic price on copy**.
 
 **Open source:** the code lives at [yanrocha1/path-of-newbie](https://github.com/yanrocha1/path-of-newbie), under the MIT license.
 
